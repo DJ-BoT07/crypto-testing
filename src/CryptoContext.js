@@ -5,7 +5,7 @@ import axios from "axios";
 import { CoinList } from "./config/api";
 import { onSnapshot, doc } from "firebase/firestore";
 
-const Crypto = createContext();
+export const Crypto = createContext();
 
 const CryptoContext = ({ children }) => {
   const [currency, setCurrency] = useState("INR");
